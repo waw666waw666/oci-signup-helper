@@ -6,7 +6,7 @@
 # Restarting the container picks up newer releases without rebuilding the Docker image.
 # Set SELFHOST_VERSION=vX.Y.Z to pin a release, or SELFHOST_MIRROR=https://... for a mirror.
 
-FROM python:3.12-slim-bookworm AS runtime
+FROM python:3.15-slim-bookworm AS runtime
 
 LABEL org.opencontainers.image.title="oci-signup-helper" \
       org.opencontainers.image.description="Runtime image for oci-signup-helper (Chromium + noVNC): auto-downloads and runs the latest verified release binary" \
